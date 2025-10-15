@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telegram Clone Mobile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background-color: #0e1621;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    /* Телефон контейнер */
+    .phone {
+      width: 390px;
+      height: 780px;
+      background-color: #17212b;
+      border-radius: 25px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 2px solid #2b5278;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+
+    /* stories */
+    .stories {
+      flex-shrink: 0;
+      display: flex;
+      overflow-x: auto;
+      padding: 10px;
+      gap: 10px;
+      background-color: #17212b;
+      border-bottom: 1px solid #2b5278;
+    }
+
+    .story {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .story img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      border: 2px solid #40a7e3;
+      background: #2b5278;
+    }
+
+    .story span {
+      font-size: 12px;
+      color: #ccc;
+      max-width: 60px;
+      text-align: center;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    /* Chats */
+    .chats {
+      flex: 1;
+      overflow-y: auto;
+      background-color: #0e1621;
+      height: calc(100% - 90px); /* stories биіктігі алып тасталды */
+    }
+
+    .chat {
+      display: flex;
+      align-items: center;
+      padding: 10px 15px;
+      border-bottom: 1px solid #1f2c39;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .chat:hover {
+      background-color: #2b5278;
+    }
+
+    .chat img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #2b5278;
+      margin-right: 12px;
+      flex-shrink: 0;
+    }
+
+    .chat-info {
+      flex: 1;
+    }
+
+    .chat-info h4 {
+      font-size: 16px;
+      color: white;
+    }
+
+    .chat-info p {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 3px;
+    }
+
+    /* Scrollbar көрінетін */
+    .chats::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .chats::-webkit-scrollbar-thumb {
+      background: #2b5278;
+      border-radius: 3px;
+    }
+
+    .chats::-webkit-scrollbar-track {
+      background: #0e1621;
+    }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <!-- Сторис -->
+    <div class="stories">
+      <div class="story"><img src="ava4.jpeg"><span>Мой сторис</span></div>
+      <div class="story"><img src="ava5.jpeg"><span>Аружан</span></div>
+      <div class="story"><img src="ava7.jpeg"><span>Аяжан</span></div>
+      <div class="story"><img src="ava9.jpeg"><span>2F4</span></div>
+      <div class="story"><img src="ava6.jpeg"><span>F4</span></div>
+      <div class="story"><img src="ava8.jpeg"><span>Jihc girls</span></div>
+    </div>
+
+    <!-- Чаты -->
+    <div class="chats">
+      <div class="chat"><img src="prfl4.jpeg"><div class="chat-info"><h4>Jihc girls chat</h4><p>...</p></div></div>
+      <div class="chat"><img src="WhatsApp Image 2025-10-15 at 12.28.01 (2).jpeg"><div class="chat-info"><h4>Мама</h4><p>...</p></div></div>
+      <div class="chat"><img src="profile.jpeg"><div class="chat-info"><h4>Папа</h4><p>...</p></div></div>
+      <div class="chat"><img src="chat.jpeg"><div class="chat-info"><h4>F4</h4><p>...</p></div></div>
+      <div class="chat"><img src="profile.jpeg"><div class="chat-info"><h4>2F4 web 25/26</h4><p>...</p></div></div>
+      <div class="chat"><img src="WhatsApp Image 2025-10-15 at 12.28.03 (2).jpeg"><div class="chat-info"><h4>Аружан</h4><p>...</p></div></div>
+      <div class="chat"><img src="ava8.jpeg"><div class="chat-info"><h4>Ару</h4><p>...</p></div></div>
+      <div class="chat"><img src="profile.jpeg"><div class="chat-info"><h4>Save us bot</h4><p>...</p></div></div>
+      <div class="chat"><img src="ava9.jpeg"><div class="chat-info"><h4>Аяжан</h4><p>...</p></div></div>
+      <div class="chat"><img src="ava7.jpeg"><div class="chat-info"><h4>Улпан</h4><p>...</p></div></div>
+      <div class="chat"><img src="ava4.jpeg"><div class="chat-info"><h4>Еркеназ</h4><p>...</p></div></div>
+      <div class="chat"><img src="ava3.jpeg"><div class="chat-info"><h4>Жанасыл</h4><p>...</p></div></div>
+      <div class="chat"><img src="prfl4.jpeg"><div class="chat-info"><h4>F4 girls</h4><p>...</p></div></div>
+      <div class="chat"><img src="profile.jpeg"><div class="chat-info"><h4>2F4</h4><p>...</p></div></div>
+      <div class="chat"><img src="ava5.jpeg"><div class="chat-info"><h4>Jihc</h4><p>...</p></div></div>
+      <div class="chat"><img src="profile.jpeg"><div class="chat-info"><h4>Алижан</h4><p>...</p></div></div>
+      <div class="chat"><img src="profile.jpeg"><div class="chat-info"><h4>Ата</h4><p>...</p></div></div>
+      <div class="chat"><img src="ava1.jpeg"><div class="chat-info"><h4>Апа</h4><p>...</p></div></div>
+      <div class="chat"><img src="WhatsApp Image 2025-10-15 at 12.28.01 (1).jpeg"><div class="chat-info"><h4>Жасмин</h4><p>...</p></div></div>
+      <div class="chat"><img src="WhatsApp Image 2025-10-15 at 12.28.02.jpeg"><div class="chat-info"><h4>Тичер</h4><p>...</p></div></div>
+      <div class="chat"><img src="WhatsApp Image 2025-10-15 at 12.28.01 (2).jpeg"><div class="chat-info"><h4>Exams</h4><p>тест үшін</p></div></div>
+      <div class="chat"><img src="prfl3.jpeg"><div class="chat-info"><h4>Aizhan</h4><p>2F4</p></div></div>
+      <div class="chat"><img src="WhatsApp Image 2025-10-15 at 12.28.02 (2).jpeg"><div class="chat-info"><h4>Scroll ok</h4><p>..</p></div></div>
+    </div>
+  </div>
+</body>
+</html>
